@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display:grid;
+    place-items: center;
+    min-height: 100vh;
+    background-color: burlywood;
+    color: rgb(98, 8, 8);
+}
+.card{
+    width: auto;
+    background-color:rgb(185, 140, 80);
+    padding: 3rem 2rem;
+    box-shadow: 0 0 0.5rem rgb(0, 0, 0 ,0.9);
+    border-radius: 1rem;
+}
+.property{
+    color: rgb(61, 1, 1);
+    display: flex;
+    align-items: flex-start;
+    margin: 1rem 0;
+    column-gap: 1rem;
+}
+.search-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 30vw;
+    height: 10vh;
+    background-color:rgb(185, 140, 80) ;
+    margin-bottom: 2rem;
+}
+.search-form-input,
+.search-form-button{
+    flex-basis: 70%;
+    font-size: 1.1rem;
+    padding: .6rem 1rem;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    color:rgb(44, 2, 2) ;
+}
+.search-form-button{
+    flex-basis: 30%;
+    cursor: pointer;
+    border-left: 1px solid;
+}
+.search-form-button:hover{
+    background-color: rgb(141, 109, 69);
+    color: rgb(31, 2, 2);
+    box-shadow: 0 0 .5rem rgb(118, 49, 49);
+    inset:0 0 .5rem rgb(33, 2, 2) ;
+}
